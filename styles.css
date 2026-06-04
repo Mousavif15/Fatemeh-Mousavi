@@ -1,0 +1,33 @@
+.title {
+    color: #bb6b00;
+    text-align: center;
+}
+
+.Background {
+    position: relative;
+    background-clip: border-box;
+    background-image: url(Background.png);
+    padding: 20px;
+    width: 945px;
+    height: 402px;
+    margin: auto;
+    background-repeat: no-repeat;
+    background-origin: padding-box;
+    background-color: #6c7883;
+    background-blend-mode: overlay;
+    background-size: cover;
+}
+
+.Char1 {
+    position: absolute;
+    left: 471px;
+    top: 95px;
+    width: 170px;
+}
+
+.Char2 {
+    position: absolute;
+    left: 124px;
+    top: 273px;
+    width: 350px
+}
